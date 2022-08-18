@@ -32,5 +32,5 @@
 ## Maintenance
 
 * on a monthly basis review repository access permissions removing or reducing permissions as needed to accommodate resourcing
-* review Dependabot alerts and ensure that critical vulnerabilities are prioritized in next iteration
+* on a daily basis review Dependabot alerts and ensure that critical vulnerabilities are prioritized in next iteration
 
