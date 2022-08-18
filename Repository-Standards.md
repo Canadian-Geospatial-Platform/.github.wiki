@@ -9,6 +9,13 @@
 * include a `CONTRIBUTING.md` (e.g. https://github.com/github/docs/blob/main/CONTRIBUTING.md)
 * include a `LICENSE.md` (be sure to audit the licensing of any third party software and ensure that the license you choose is compatible)
 
+## Project management
+
+* set up a milestones for releases
+* if scrum is employed, set up a milestone for each iteration and ensure that issues are assigned
+* pin any significant issues that are being addressed in the current iteration
+* if your repo is standalone, set up a **Project** to provide a way for progress to be communicated
+
 ## Security
 
 * set up a **Security policy** if applicable
@@ -22,4 +29,8 @@
   * **Require a pull request before merging**
   * **Require deployments to succeed before merging** if applicable
 
+## Maintenance
+
+* on a monthly basis review repository access permissions removing or reducing permissions as needed to accommodate resourcing
+* review Dependabot alerts and ensure that critical vulnerabilities are prioritized in next iteration
 
