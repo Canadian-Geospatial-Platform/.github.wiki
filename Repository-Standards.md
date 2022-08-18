@@ -26,7 +26,7 @@
 ## Branch Protection
 
 * for the "main" branch set up protection by enabling:
-  * **Require a pull request before merging**
+  * **Require a pull request before merging** and **Require approvals** with minimum of 1 approval
   * **Require deployments to succeed before merging** if applicable
 
 ## Maintenance
