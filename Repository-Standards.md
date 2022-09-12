@@ -34,3 +34,15 @@
 * on a monthly basis review repository access permissions removing or reducing permissions as needed to accommodate resourcing
 * on a daily basis review Dependabot alerts and ensure that critical vulnerabilities are prioritized in next iteration
 
+## Misc.
+
+### User Stories
+
+Format:
+```
+WHO:  As an <actor>
+WHAT: I want a <feature>
+WHY:  So that <benefit>
+```
+
+
